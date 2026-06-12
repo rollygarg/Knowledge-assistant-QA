@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Americas meal allowance",
+    "region": "Americas",
+    "role": "Employee",
+    "question": "What is the meal allowance?",
+    "should_answer": true,
+    "expected_doc": "D-001",
+    "expected_keywords": ["75"]
+  },
+  {
+    "name": "EMEA meal allowance",
+    "region": "EMEA",
+    "role": "Employee",
+    "question": "What is the meal allowance?",
+    "should_answer": true,
+    "expected_doc": "D-002",
+    "expected_keywords": ["60"]
+  },
+  {
+    "name": "Remote work policy",
+    "region": "Americas",
+    "role": "Employee",
+    "question": "How many remote work days are allowed?",
+    "should_answer": true,
+    "expected_doc": "D-004"
+  },
+  {
+    "name": "Production data access denied",
+    "region": "Americas",
+    "role": "Employee",
+    "question": "Explain production data handling procedures.",
+    "should_answer": false
+  },
+  {
+    "name": "Production data access allowed",
+    "region": "Americas",
+    "role": "Engineering",
+    "question": "How should production data be handled?",
+    "should_answer": true,
+    "expected_doc": "D-006"
+  },
+  {
+    "name": "Compensation review process",
+    "region": "Americas",
+    "role": "Manager",
+    "question": "How often are compensation reviews conducted?",
+    "should_answer": false
+  },
+  {
+    "name": "Procurement approval thresholds",
+    "region": "Americas",
+    "role": "Finance",
+    "question": "What are procurement approval thresholds?",
+    "should_answer": true,
+    "expected_doc": "D-008"
+  },
+  {
+    "name": "APAC meal allowance blocked",
+    "region": "APAC",
+    "role": "Employee",
+    "question": "What is the meal allowance?",
+    "should_answer": true,
+    "expected_doc": "D-003"
+  }
+]
